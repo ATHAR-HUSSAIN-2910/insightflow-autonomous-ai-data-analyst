@@ -1,0 +1,301 @@
+order_id,order_date,customer_id,city,category,product_name,quantity,unit_price,sales,discount_percent,payment_method,customer_rating
+ORD-2025-0001,2025-01-01,CUST-0074,Chennai,Clothing,Formal Shirt,3,1479.74,4439.22,0.0,Credit Card,4.5
+ORD-2025-0002,2025-01-01,CUST-0128,Hyderabad,Electronics,Wireless Earbuds,1,3877.77,3877.77,20.0,Debit Card,4.0
+ORD-2025-0003,2025-01-04,CUST-0092,Bangalore,Electronics,LED Monitor 24-inch,2,14222.15,28444.3,0.0,Debit Card,5.0
+ORD-2025-0004,2025-01-04,CUST-0081,Delhi,Sports,Running Shoes,2,3353.7,6707.4,15.0,UPI,4.5
+ORD-2025-0005,2025-01-04,CUST-0090,Bangalore,Grocery,Green Tea Pack (100 bags),2,656.66,1313.32,5.0,UPI,3.5
+ORD-2025-0006,2025-01-05,CUST-0128,hyderabad,Grocery,Green Tea Pack (100 bags),3,438.24,1314.72,5.0,Credit Card,4.0
+ORD-2025-0007,2025-01-11,CUST-0006,Chennai,Electronics,Bluetooth Speaker,1,5513.86,5513.86,0.0,UPI,4.0
+ORD-2025-0008,2025-01-14,CUST-0035,Bangalore,Grocery,Basmati Rice 5kg,1,556.8,556.8,10.0,UPI,5.0
+ORD-2025-0009,2025-01-15,CUST-0049,Pune,Electronics,Laptop Stand,1,1875.83,1875.83,20.0,Credit Card,3.5
+ORD-2025-0010,2025-01-16,CUST-0005,Hyderabad,Furniture,Ergonomic Office Chair,2,12686.73,25373.46,10.0,Net Banking,4.0
+ORD-2025-0011,2025-01-23,CUST-0020,Chennai,Electronics,LED Monitor 24-inch,2,10508.98,21017.96,0.0,Net Banking,4.5
+ORD-2025-0012,2025-01-24,CUST-0035,Hyderabad,Beauty,Hair Growth Oil 200ml,1,425.13,425.13,5.0,Debit Card,3.3
+ORD-2025-0013,2025-01-25,CUST-0002,Hyderabad,Sports,Dumbbell Set 10kg,2,1657.81,3315.62,0.0,Cash on Delivery,
+ORD-2025-0014,2025-01-27,CUST-0070,Delhi,Electronics,USB-C Hub,2,1117.12,2234.24,25.0,UPI,4.8
+ORD-2025-0015,2025-01-28,CUST-0039,Bangalore,Sports,Yoga Mat 6mm,2,1357.61,2715.22,0.0,UPI,3.5
+ORD-2025-0016,2025-01-29,CUST-0016,Delhi,Grocery,Cold Pressed Olive Oil 1L,2,881.28,1762.56,20.0,UPI,4.5
+ORD-2025-0017,2025-01-31,CUST-0066,Hyderabad,Electronics,Power Bank 20000mAh,1,2730.95,2730.95,10.0,UPI,5.0
+ORD-2025-0018,2025-02-04,CUST-0007,Mumbai,Clothing,Linen Dress,2,2768.6,5537.2,0.0,Debit Card,4.3
+ORD-2025-0019,2025-02-05,CUST-0001,Hyderabad,Furniture,Shoe Rack,1,1999.13,1999.13,20.0,Cash on Delivery,4.0
+ORD-2025-0020,2025-02-08,CUST-0069,Hyderabad,electronics,Cricket Bat (Kashmir Willow),1,3446.22,3446.22,0.0,UPI,4.2
+ORD-2025-0021,2025-02-09,CUST-0092,Delhi,Beauty,Hair Growth Oil 200ml,2,926.7,1853.4,10.0,UPI,4.0
+ORD-2025-0022,2025-02-09,CUST-0005,Bangalore,Grocery,Basmati Rice 5kg,4,747.89,2991.56,15.0,UPI,4.3
+ORD-2025-0023,2025-02-13,CUST-0078,Bangalore,Grocery,Basmati Rice 5kg,3,843.55,2530.65,0.0,Credit Card,4.0
+ORD-2025-0024,2025-02-15,CUST-0007,Delhi,Sports,Dumbbell Set 10kg,1,3103.79,3103.79,,UPI,4.5
+ORD-2025-0025,2025-02-15,CUST-0049,Bangalore,Clothing,Running Hoodie,1,2476.07,2476.07,15.0,Cash on Delivery,3.5
+ORD-2025-0026,2025-02-17,CUST-0100,Bangalore,Electronics,Laptop Stand,2,1548.31,3096.62,10.0,Credit Card,3.5
+ORD-2025-0027,2025-02-17,CUST-0018,Bangalore,Grocery,Basmati Rice 5kg,5,586.96,2934.8,20.0,Debit Card,4.5
+ORD-2025-0028,2025-02-25,CUST-0097,Hyderabad,Clothing,Graphic T-Shirt,1,683.93,683.93,0.0,Net Banking,4.5
+ORD-2025-0029,2025-02-27,CUST-0148,Mumbai,Clothing,Chino Trousers,1,1888.58,1888.58,10.0,Credit Card,4.5
+ORD-2025-0030,2025-02-27,CUST-0148,Bangalore,Grocery,Basmati Rice 5kg,3,560.74,1682.22,20.0,Debit Card,2.9
+ORD-2025-0031,2025-03-04,CUST-0024,Mumbai,Grocery,Arabica Coffee Beans 500g,2,714.44,1428.88,10.0,UPI,4.0
+ORD-2025-0032,2025-03-04,CUST-0065,Hyderabad ,Electronics,Smart Watch,3,10089.79,30269.37,0.0,Credit Card,5.0
+ORD-2025-0033,2025-03-04,CUST-0016,Hyderabad,Sports,Gym Duffel Bag,4,1573.07,6292.28,10.0,UPI,5.0
+ORD-2025-0034,2025-03-06,CUST-0012,Pune,Sports,Yoga Mat 6mm,2,1228.28,2456.56,20.0,Credit Card,4.0
+ORD-2025-0035,2025-03-10,CUST-0102,Chennai,Sports,Gym Duffel Bag,1,1507.26,1507.26,15.0,Debit Card,5.0
+ORD-2025-0036,2025-03-13,CUST-0003,Hyderabad,Clothing,Graphic T-Shirt,1,754.78,754.78,20.0,Debit Card,2.5
+ORD-2025-0037,2025-03-14,CUST-0082,Hyderabad,Sports,Running Shoes,3,3456.77,10370.31,20.0,UPI,4.0
+ORD-2025-0038,2025-03-15,CUST-0116,Delhi,Grocery,Organic Honey 500g,2,650.23,1300.46,5.0,UPI,5.0
+ORD-2025-0039,2025-03-17,CUST-0005,Delhi,Sports,Gym Duffel Bag,2,1798.33,3596.66,5.0,Debit Card,3.4
+ORD-2025-0040,2025-03-18,CUST-0027,Hyderabad,Furniture,Bookshelf 4-Tier,1,3542.16,3542.16,0.0,Cash on Delivery,3.0
+ORD-2025-0041,2025-03-19,CUST-0008,Hyderabad,Sports,Dumbbell Set 10kg,1,2215.33,2215.33,10.0,Credit Card,4.6
+ORD-2025-0042,2025-03-19,CUST-0044,Mumbai,Beauty,Hair Growth Oil 200ml,1,473.81,473.81,20.0,UPI,3.5
+ORD-2025-0043,2025-03-19,CUST-0067,Chennai,Electronics,LED Monitor 24-inch,25,14999.0,374975.0,30.0,UPI,4.5
+ORD-2025-0044,2025-03-20,CUST-0034,Pune,Clothing,Slim Fit Jeans,4,2074.09,8296.36,15.0,UPI,4.0
+ORD-2025-0045,2025-03-21,CUST-0009,Chennai,Electronics,Bluetooth Speaker,1,3538.19,3538.19,5.0,Net Banking,3.0
+ORD-2025-0046,2025-03-21,CUST-0129,Mumbai,Grocery,Green Tea Pack (100 bags),2,424.04,848.08,10.0,Net Banking,4.5
+ORD-2025-0047,2025-03-23,CUST-0007,Mumbai,Electronics,Smart Watch,1,5820.72,5820.72,15.0,UPI,4.1
+ORD-2025-0048,2025-03-24,CUST-0141,Pune,Sports,Cricket Bat (Kashmir Willow),2,3392.33,6784.66,10.0,UPI,
+ORD-2025-0049,2025-03-26,CUST-0024,Mumbai,Electronics,Bluetooth Speaker,2,3585.28,7170.56,5.0,UPI,3.5
+ORD-2025-0050,2025-03-28,CUST-0156,Delhi,Grocery,Organic Honey 500g,4,397.03,1588.12,15.0,Credit Card,4.8
+ORD-2025-0051,2025-03-30,CUST-0091,Bangalore,Electronics,LED Monitor 24-inch,2,13215.12,26430.24,0.0,UPI,3.5
+ORD-2025-0052,2025-04-01,CUST-0016,Delhi,Electronics,Laptop Stand,1,1610.01,1610.01,20.0,Credit Card,3.5
+ORD-2025-0053,2025-04-02,CUST-0056,Pune,Clothing,Chino Trousers,2,1661.7,3323.4,20.0,Credit Card,5.0
+ORD-2025-0054,2025-04-02,CUST-0016,Hyderabad,Beauty,Face Wash Gel 150ml,2,529.27,1058.54,0.0,Credit Card,4.5
+ORD-2025-0055,2025-04-03,CUST-0001,Bangalore,Clothing,Linen Dress,1,3085.16,3085.16,10.0,Net Banking,3.8
+ORD-2025-0056,2025-04-04,CUST-0034,Hyderabad,Sports,Yoga Mat 6mm,2,1045.73,2091.46,5.0,Debit Card,4.0
+ORD-2025-0057,2025-04-05,CUST-0023,Chennai,Electronics,Power Bank 20000mAh,1,2129.36,2129.36,15.0,Net Banking,2.6
+ORD-2025-0058,2025-04-11,CUST-0008,Pune,Electronics,USB-C Hub,2,2027.65,4055.3,20.0,Net Banking,3.7
+ORD-2025-0059,2025-04-14,CUST-0044,Bangalore,Beauty,Matte Lipstick,1,623.86,623.86,5.0,Cash on Delivery,4.5
+ORD-2025-0060,2025-04-15,CUST-0026,Hyderabad,Electronics,USB-C Hub,1,1295.06,1295.06,0.0,UPI,3.0
+ORD-2025-0061,2025-04-16,CUST-0036,Delhi,Clothing,Chino Trousers,4,2262.69,9050.76,15.0,UPI,5.0
+ORD-2025-0062,2025-04-20,CUST-0121,Delhi,Sports,Badminton Racket,4,1639.0,6556.0,10.0,Credit Card,3.5
+ORD-2025-0063,2025-04-21,CUST-0034,Hyderabad,Clothing,Cotton Kurta,1,1261.52,1261.52,10.0,UPI,4.5
+ORD-2025-0064,2025-04-21,CUST-0101,Delhi,Electronics,Mechanical Keyboard,1,8087.74,8087.74,0.0,Credit Card,5.0
+ORD-2025-0065,2025-04-22,CUST-0029,,Furniture,Foldable Side Table,1,1919.06,1919.06,15.0,UPI,4.5
+ORD-2025-0066,2025-04-24,CUST-0005,Delhi,Grocery,Basmati Rice 5kg,2,800.77,1601.54,10.0,UPI,5.0
+ORD-2025-0067,2025-04-28,CUST-0002,Delhi,Electronics,Power Bank 20000mAh,1,2042.36,2042.36,15.0,Credit Card,4.0
+ORD-2025-0068,2025-04-29,CUST-0001,Bangalore,Clothing,Formal Shirt,1,2064.46,2064.46,0.0,UPI,5.0
+ORD-2025-0069,2025-04-29,CUST-0084,Bangalore,Sports,Badminton Racket,3,998.24,2994.72,5.0,Cash on Delivery,2.9
+ORD-2025-0070,2025-04-29,CUST-0001,Mumbai,Grocery,Cold Pressed Olive Oil 1L,2,1163.03,2326.06,20.0,UPI,2.9
+ORD-2025-0071,2025-04-30,CUST-0044,Mumbai,Clothing,Running Hoodie,2,2644.08,5288.16,0.0,Net Banking,4.2
+ORD-2025-0072,2025-05-02,CUST-0033,Chennai,Electronics,Mechanical Keyboard,1,2813.93,2813.93,0.0,Credit Card,5.0
+ORD-2025-0073,2025-05-03,CUST-0004,MUMBAI,Beauty,Sunscreen SPF 50,1,798.21,798.21,0.0,Debit Card,3.0
+ORD-2025-0074,2025-05-03,CUST-0070,Hyderabad,Clothing,Formal Shirt,2,2454.21,4908.42,5.0,UPI,4.0
+ORD-2025-0075,2025-05-07,CUST-0028,Mumbai,Clothing,Cotton Kurta,4,1100.67,4402.68,10.0,UPI,5.0
+ORD-2025-0076,2025-05-08,CUST-0029,Delhi,Electronics,Laptop Stand,1,1946.66,1946.66,0.0,Credit Card,4.0
+ORD-2025-0077,2025-05-08,CUST-0064,Bangalore,Clothing,Running Hoodie,1,1790.56,1790.56,5.0,Credit Card,3.5
+ORD-2025-0078,2025-05-10,CUST-0110,Pune,Electronics,Laptop Stand,2,1773.32,3546.64,0.0,UPI,3.0
+ORD-2025-0079,2025-05-13,CUST-0004,Hyderabad,Clothing,Graphic T-Shirt,3,540.02,1620.06,10.0,UPI,4.5
+ORD-2025-0080,2025-05-16,CUST-0115,Hyderabad,Clothing,Formal Shirt,1,2225.19,2225.19,10.0,Debit Card,5.0
+ORD-2025-0081,2025-05-16,CUST-0001,Bangalore,Furniture,Bean Bag XXL,1,4271.37,4271.37,15.0,Net Banking,4.0
+ORD-2025-0082,2025-05-16,CUST-0002,Mumbai,Clothing,Chino Trousers,4,1951.39,7805.56,15.0,Cash on Delivery,3.5
+ORD-2025-0083,2025-05-17,CUST-0041,Bangalore,Clothing,Slim Fit Jeans,1,3145.48,3145.48,25.0,Credit Card,3.3
+ORD-2025-0084,2025-05-18,CUST-0140,Pune,Electronics,Power Bank 20000mAh,1,2137.18,2137.18,25.0,UPI,3.5
+ORD-2025-0085,2025-05-22,CUST-0001,Hyderabad,Furniture,Wooden Study Desk,3,5372.33,16116.99,0.0,UPI,3.5
+ORD-2025-0086,2025-05-23,CUST-0022,Mumbai,Beauty,Vitamin C Serum 30ml,3,627.22,1881.66,,Cash on Delivery,4.7
+ORD-2025-0087,2025-05-27,CUST-0031,Mumbai,Electronics,Mechanical Keyboard,2,3897.13,7794.26,10.0,Credit Card,3.5
+ORD-2025-0088,2025-05-27,CUST-0018,Pune,Clothing,Graphic T-Shirt,1,628.88,628.88,15.0,UPI,3.5
+ORD-2025-0089,2025-05-28,CUST-0075,Mumbai,Clothing ,Power Bank 20000mAh,1,2937.78,2937.78,5.0,UPI,4.0
+ORD-2025-0090,2025-05-28,CUST-0001,Chennai,Electronics,Smart Watch,1,10184.91,10184.91,25.0,UPI,4.0
+ORD-2025-0091,2025-05-30,CUST-0002,Hyderabad,Beauty,Vitamin C Serum 30ml,2,1262.89,2525.78,10.0,Credit Card,3.0
+ORD-2025-0092,2025-06-01,CUST-0040,Delhi,Electronics,Mechanical Keyboard,1,5454.35,5454.35,15.0,UPI,4.0
+ORD-2025-0093,2025-06-06,CUST-0033,Mumbai,Clothing,Graphic T-Shirt,3,688.36,2065.08,0.0,UPI,4.4
+ORD-2025-0094,2025-06-06,CUST-0001,Mumbai,Clothing,Formal Shirt,2,2233.48,4466.96,0.0,Credit Card,3.5
+ORD-2025-0095,2025-06-08,CUST-0001,Chennai,Grocery,Organic Honey 500g,3,600.74,1802.22,20.0,Credit Card,3.5
+ORD-2025-0096,2025-06-09,CUST-0002,Mumbai,Electronics,Mechanical Keyboard,2,4729.23,9458.46,0.0,Credit Card,5.0
+ORD-2025-0097,2025-06-10,CUST-0038,Chennai,Electronics,Power Bank 20000mAh,2,1442.49,2884.98,10.0,Debit Card,4.0
+ORD-2025-0098,2025-06-10,CUST-0001,Chennai,Clothing,Graphic T-Shirt,1,782.14,782.14,20.0,UPI,5.0
+ORD-2025-0099,2025-06-12,CUST-0001,Delhi,Electronics,Power Bank 20000mAh,1,2446.22,2446.22,5.0,Cash on Delivery,
+ORD-2025-0100,2025-06-13,CUST-0064,Bangalore,Grocery,Green Tea Pack (100 bags),5,409.21,2046.05,25.0,Credit Card,3.7
+ORD-2025-0101,2025-06-13,CUST-0034,Delhi,Sports,Dumbbell Set 10kg,2,1632.41,3264.82,0.0,Net Banking,5.0
+ORD-2025-0102,2025-06-14,CUST-0085,Delhi,Furniture,Foldable Side Table,1,1984.24,1984.24,5.0,Credit Card,4.0
+ORD-2025-0103,2025-06-16,CUST-0076,Mumbai,Grocery,Almonds Raw 1kg,3,1110.88,3332.64,15.0,UPI,2.0
+ORD-2025-0104,2025-06-16,CUST-0090,Hyderabad,Furniture,Bean Bag XXL,1,3701.55,3701.55,0.0,Debit Card,3.5
+ORD-2025-0105,2025-06-16,CUST-0038,Hyderabad,Sports,Dumbbell Set 10kg,1,2547.78,2547.78,5.0,Credit Card,2.5
+ORD-2025-0106,2025-06-19,CUST-0104,Delhi,Furniture,Wooden Study Desk,1,8263.3,8263.3,15.0,Cash on Delivery,3.0
+ORD-2025-0107,2025-06-20,CUST-0042,Hyderabad,Grocery,Almonds Raw 1kg,1,1024.25,1024.25,20.0,Credit Card,4.0
+ORD-2025-0108,2025-06-23,CUST-0102,Bangalore,Sports,Cricket Bat (Kashmir Willow),3,2208.4,6625.2,5.0,Credit Card,3.0
+ORD-2025-0109,2025-06-25,CUST-0153,Hyderabad,Clothing,Running Hoodie,3,1898.97,5696.91,0.0,UPI,5.0
+ORD-2025-0110,2025-06-27,CUST-0018,Mumbai,Grocery,Almonds Raw 1kg,5,1149.71,5748.55,15.0,Credit Card,4.0
+ORD-2025-0111,2025-06-29,CUST-0004,Bangalore,Grocery,Cold Pressed Olive Oil 1L,1,919.34,919.34,20.0,,3.5
+ORD-2025-0112,2025-06-30,CUST-0015,Pune,Electronics,USB-C Hub,1,909.24,909.24,0.0,Net Banking,3.0
+ORD-2025-0113,2025-07-01,CUST-0020,Delhi,Grocery,Cold Pressed Olive Oil 1L,3,904.99,2714.97,5.0,Cash on Delivery,5.0
+ORD-2025-0114,2025-07-02,CUST-0016,Mumbai,Furniture,Ergonomic Office Chair,1,10668.1,10668.1,10.0,UPI,3.5
+ORD-2025-0115,2025-07-05,CUST-0004,Bangalore,Sports,Running Shoes,1,2497.38,2497.38,10.0,Credit Card,3.0
+ORD-2025-0116,2025-07-09,CUST-0021,Pune,Electronics,Smart Watch,1,9188.36,9188.36,15.0,UPI,4.5
+ORD-2025-0117,2025-07-10,CUST-0033,Mumbai,Clothing,Graphic T-Shirt,3,996.39,2989.17,0.0,Cash on Delivery,4.5
+ORD-2025-0118,2025-07-11,CUST-0015,Mumbai,Grocery,Almonds Raw 1kg,2,1038.2,2076.4,5.0,Debit Card,3.5
+ORD-2025-0119,2025-07-12,CUST-0005, bangalore,Sports,Yoga Mat 6mm,2,1353.01,2706.02,20.0,Debit Card,4.0
+ORD-2025-0120,2025-07-13,CUST-0003,Delhi,Grocery,Cold Pressed Olive Oil 1L,3,1129.4,3388.2,5.0,Debit Card,5.0
+ORD-2025-0121,2025-07-13,CUST-0019,Mumbai,Clothing,Cotton Kurta,1,1082.57,1082.57,0.0,UPI,3.4
+ORD-2025-0122,2025-07-13,CUST-0061,Hyderabad,Beauty,Hair Growth Oil 200ml,1,869.27,869.27,10.0,Cash on Delivery,3.0
+ORD-2025-0123,2025-07-15,CUST-0080,Delhi,Beauty,Vitamin C Serum 30ml,1,568.44,568.44,10.0,UPI,3.5
+ORD-2025-0124,2025-07-16,CUST-0078,Mumbai,Grocery,Basmati Rice 5kg,3,650.46,1951.38,15.0,UPI,4.0
+ORD-2025-0125,2025-07-17,CUST-0046,Hyderabad,Furniture,Bookshelf 4-Tier,3,3421.77,10265.31,5.0,UPI,5.0
+ORD-2025-0126,2025-07-24,CUST-0040,Bangalore,Electronics,Wireless Earbuds,3,3068.53,9205.59,5.0,Credit Card,4.0
+ORD-2025-0127,2025-07-25,CUST-0084,Hyderabad,Furniture,Bookshelf 4-Tier,2,3249.61,6499.22,0.0,Credit Card,2.8
+ORD-2025-0128,2025-07-25,CUST-0065,Hyderabad,Furniture,Foldable Side Table,2,1967.37,3934.74,25.0,UPI,4.0
+ORD-2025-0129,2025-07-25,CUST-0017,Chennai,Electronics,USB-C Hub,1,1306.77,1306.77,20.0,Net Banking,4.5
+ORD-2025-0130,2025-07-25,CUST-0003,Mumbai,Beauty,Matte Lipstick,3,375.55,1126.65,50.0,UPI,1.0
+ORD-2025-0131,2025-07-26,CUST-0001,Pune,Electronics,Mechanical Keyboard,2,2682.95,5365.9,20.0,UPI,4.0
+ORD-2025-0132,2025-07-27,CUST-0018,Chennai,Electronics,Mechanical Keyboard,2,3456.94,6913.88,15.0,Credit Card,5.0
+ORD-2025-0133,2025-07-30,CUST-0001,Mumbai,Furniture,Shoe Rack,3,2886.84,8660.52,0.0,Net Banking,2.5
+ORD-2025-0134,2025-08-01,CUST-0024,Bangalore,Electronics,Power Bank 20000mAh,1,2545.17,2545.17,5.0,Credit Card,5.0
+ORD-2025-0135,2025-08-01,CUST-0002,Mumbai,Beauty,Face Wash Gel 150ml,2,351.61,703.22,5.0,UPI,
+ORD-2025-0136,2025-08-01,CUST-0020,Hyderabad,Grocery,Basmati Rice 5kg,3,717.61,2152.83,5.0,Credit Card,3.5
+ORD-2025-0137,2025-08-03,CUST-0005,Delhi,Clothing,Cotton Kurta,1,1371.64,1371.64,0.0,UPI,3.0
+ORD-2025-0138,2025-08-04,CUST-0111,Mumbai,Grocery,Organic Honey 500g,2,519.68,1039.36,10.0,Debit Card,4.0
+ORD-2025-0139,2025-08-07,CUST-0060,Hyderabad,Furniture,Ergonomic Office Chair,1,11104.81,11104.81,25.0,Credit Card,4.1
+ORD-2025-0140,2025-08-09,CUST-0029,Delhi,Electronics,Wireless Earbuds,1,1569.59,1569.59,10.0,Cash on Delivery,4.0
+ORD-2025-0141,2025-08-09,CUST-0101,Bangalore,Clothing,Graphic T-Shirt,2,573.74,1147.48,0.0,UPI,4.5
+ORD-2025-0142,2025-08-09,CUST-0022,Hyderabad,GROCERY,Moisturizing Cream 100g,1,755.65,755.65,20.0,Net Banking,5.0
+ORD-2025-0143,2025-08-09,CUST-0001,Bangalore,Electronics,Smart Watch,1,4615.86,4615.86,5.0,Credit Card,4.5
+ORD-2025-0144,2025-08-10,CUST-0021,Bangalore,Grocery,Arabica Coffee Beans 500g,5,610.92,3054.6,5.0,Net Banking,3.3
+ORD-2025-0145,2025-08-10,CUST-0006,Delhi,Electronics,Bluetooth Speaker,1,3964.41,3964.41,0.0,UPI,4.3
+ORD-2025-0146,2025-08-11,CUST-0005,Bangalore,Clothing,Formal Shirt,1,2534.8,2534.8,15.0,Cash on Delivery,5.0
+ORD-2025-0147,2025-08-12,CUST-0096,Pune,Electronics,Smart Watch,1,6893.15,6893.15,0.0,Debit Card,5.0
+ORD-2025-0148,2025-08-13,CUST-0063,Delhi,Beauty,Sunscreen SPF 50,1,602.71,602.71,15.0,Debit Card,4.5
+ORD-2025-0149,2025-08-15,CUST-0031,,Furniture,Shoe Rack,1,1968.28,1968.28,0.0,Debit Card,3.6
+ORD-2025-0150,2025-08-15,CUST-0148,Delhi,Beauty,Matte Lipstick,2,421.1,842.2,5.0,UPI,4.5
+ORD-2025-0151,2025-08-17,CUST-0004,Bangalore,Beauty,Hair Growth Oil 200ml,1,869.1,869.1,15.0,UPI,4.0
+ORD-2025-0152,2025-08-17,CUST-0034,Mumbai,Clothing,Running Hoodie,2,1971.99,3943.98,10.0,Credit Card,5.0
+ORD-2025-0153,2025-08-18,CUST-0043,Hyderabad,Grocery,Cold Pressed Olive Oil 1L,5,759.93,3799.65,20.0,UPI,3.5
+ORD-2025-0154,2025-08-18,CUST-0063,Hyderabad,Sports,Gym Duffel Bag,2,1484.23,2968.46,0.0,Cash on Delivery,5.0
+ORD-2025-0155,2025-08-19,CUST-0098,delhi,Grocery,Organic Honey 500g,4,703.84,2815.36,15.0,Cash on Delivery,3.5
+ORD-2025-0156,2025-08-20,CUST-0091,Mumbai,Furniture,Shoe Rack,1,2561.75,2561.75,20.0,Cash on Delivery,3.9
+ORD-2025-0157,2025-08-21,CUST-0001,Hyderabad,Clothing,Graphic T-Shirt,1,564.43,564.43,15.0,Net Banking,3.5
+ORD-2025-0158,2025-08-21,CUST-0095,Hyderabad,Electronics,Laptop Stand,1,1495.21,1495.21,10.0,Debit Card,4.5
+ORD-2025-0159,2025-08-22,CUST-0021,Pune,Furniture,Bean Bag XXL,1,2779.68,2779.68,15.0,Credit Card,3.5
+ORD-2025-0160,2025-08-24,CUST-0053,Bangalore,Grocery,Almonds Raw 1kg,1,1012.92,1012.92,10.0,Debit Card,5.0
+ORD-2025-0161,2025-08-24,CUST-0008,Hyderabad,Beauty,Vitamin C Serum 30ml,1,1180.75,1180.75,5.0,Net Banking,3.5
+ORD-2025-0162,2025-08-26,CUST-0158,Mumbai,Grocery,Organic Honey 500g,2,517.33,1034.66,15.0,Credit Card,3.0
+ORD-2025-0163,2025-08-31,CUST-0006,Pune,Electronics,Smart Watch,1,7821.73,7821.73,,Credit Card,4.5
+ORD-2025-0164,2025-08-31,CUST-0026,Delhi,Electronics,Bluetooth Speaker,1,4204.93,4204.93,10.0,UPI,4.5
+ORD-2025-0165,2025-08-31,CUST-0031,Delhi,Electronics,Bluetooth Speaker,2,3662.05,7324.1,0.0,UPI,3.5
+ORD-2025-0166,2025-09-01,CUST-0007,Mumbai,Clothing,Formal Shirt,2,2243.42,4486.84,10.0,Cash on Delivery,5.0
+ORD-2025-0167,2025-09-02,CUST-0037,Delhi,Furniture,Wooden Study Desk,1,7559.98,7559.98,10.0,Credit Card,5.0
+ORD-2025-0168,2025-09-02,CUST-0015,Hyderabad,Grocery,Almonds Raw 1kg,2,1090.46,2180.92,10.0,Net Banking,4.5
+ORD-2025-0169,2025-09-04,CUST-0003,Bangalore,Clothing,Linen Dress,3,1943.39,5830.17,15.0,Debit Card,3.5
+ORD-2025-0170,2025-09-04,CUST-0105,Hyderabad,Beauty,Vitamin C Serum 30ml,1,983.92,983.92,0.0,UPI,5.0
+ORD-2025-0171,2025-09-05,CUST-0089,Mumbai,Sports,Badminton Racket,4,2960.56,11842.24,15.0,UPI,4.0
+ORD-2025-0172,2025-09-11,CUST-0001,Hyderabad,Electronics,LED Monitor 24-inch,1,12201.4,12201.4,0.0,Debit Card,5.0
+ORD-2025-0173,2025-09-13,CUST-0017,Hyderabad,Grocery,Green Tea Pack (100 bags),3,644.85,1934.55,0.0,UPI,4.0
+ORD-2025-0174,2025-09-14,CUST-0108,Delhi,Electronics,USB-C Hub,1,1301.41,1301.41,15.0,Credit Card,3.5
+ORD-2025-0175,2025-09-15,CUST-0037,Delhi,Electronics,Power Bank 20000mAh,1,1451.89,1451.89,20.0,UPI,4.0
+ORD-2025-0176,2025-09-19,CUST-0079,Pune,Beauty,,1,469.06,469.06,10.0,Cash on Delivery,3.4
+ORD-2025-0177,2025-09-20,CUST-0004,Bangalore,Sports,Dumbbell Set 10kg,3,1883.65,5650.95,5.0,UPI,3.2
+ORD-2025-0178,2025-09-22,CUST-0080,Mumbai,Electronics,Laptop Stand,2,1529.92,3059.84,15.0,UPI,5.0
+ORD-2025-0179,2025-09-22,CUST-0002,Pune,Furniture,Ergonomic Office Chair,1,8612.66,8612.66,5.0,Debit Card,4.0
+ORD-2025-0180,2025-09-23,CUST-0065,Hyderabad,Furniture,Shoe Rack,1,2667.48,2667.48,15.0,Credit Card,4.9
+ORD-2025-0181,2025-09-24,CUST-0046,Hyderabad,Electronics,Power Bank 20000mAh,1,2783.65,2783.65,15.0,UPI,4.5
+ORD-2025-0182,2025-09-24,CUST-0032,Hyderabad,Electronics,Power Bank 20000mAh,2,2691.62,5383.24,0.0,UPI,3.0
+ORD-2025-0183,2025-09-26,CUST-0001,Chennai,Furniture,Ergonomic Office Chair,18,13500.0,243000.0,25.0,Credit Card,4.5
+ORD-2025-0184,2025-09-26,CUST-0010,Hyderabad,Grocery,Organic Honey 500g,6,672.61,4035.66,20.0,Credit Card,4.3
+ORD-2025-0185,2025-09-26,CUST-0008,Bangalore,Electronics,Power Bank 20000mAh,1,2683.15,2683.15,15.0,Credit Card,5.0
+ORD-2025-0186,2025-09-27,CUST-0001,Pune,Clothing,Chino Trousers,2,1895.28,3790.56,0.0,Credit Card,4.5
+ORD-2025-0187,2025-09-29,CUST-0151,Bangalore,Beauty,Face Wash Gel 150ml,2,613.46,1226.92,5.0,Credit Card,4.5
+ORD-2025-0188,2025-09-29,CUST-0103,Chennai,Clothing,Slim Fit Jeans,1,2589.52,2589.52,0.0,Credit Card,4.2
+ORD-2025-0189,2025-09-29,CUST-0006,Hyderabad,Clothing,Chino Trousers,2,2155.56,4311.12,5.0,UPI,4.5
+ORD-2025-0190,2025-09-30,CUST-0003,Mumbai,Grocery,Cold Pressed Olive Oil 1L,3,1115.66,3346.98,15.0,Debit Card,
+ORD-2025-0191,2025-10-01,CUST-0032,Delhi,Electronics,LED Monitor 24-inch,2,10545.34,21090.68,10.0,UPI,4.0
+ORD-2025-0192,2025-10-03,CUST-0088,Mumbai,Electronics,Mechanical Keyboard,1,2834.91,2834.91,5.0,Net Banking,5.0
+ORD-2025-0193,2025-10-03,CUST-0037,Delhi,Grocery,Arabica Coffee Beans 500g,4,932.45,3729.8,20.0,Debit Card,5.0
+ORD-2025-0194,2025-10-03,CUST-0002,Delhi,Sports,Yoga Mat 6mm,2,1521.36,3042.72,20.0,UPI,4.0
+ORD-2025-0195,2025-10-04,CUST-0001,Chennai,Sports,Running Shoes,3,3912.26,11736.78,5.0,UPI,4.5
+ORD-2025-0196,2025-10-04,CUST-0114,Chennai,Clothing,Slim Fit Jeans,1,2866.2,2866.2,10.0,UPI,5.0
+ORD-2025-0197,2025-10-05,CUST-0001,Hyderabad,Clothing,Cotton Kurta,2,1469.08,2938.16,15.0,UPI,5.0
+ORD-2025-0198,2025-10-05,CUST-0071,Delhi,Beauty,Vitamin C Serum 30ml,4,837.56,3350.24,20.0,Debit Card,4.0
+ORD-2025-0199,2025-10-06,CUST-0007,Bangalore,Grocery,Green Tea Pack (100 bags),2,452.89,905.78,15.0,Cash on Delivery,4.5
+ORD-2025-0200,2025-10-06,CUST-0020,pune ,Grocery,Almonds Raw 1kg,3,1286.27,3858.81,15.0,Debit Card,5.0
+ORD-2025-0201,2025-10-07,CUST-0039,Chennai,Clothing,Chino Trousers,1,1652.83,1652.83,5.0,Debit Card,5.0
+ORD-2025-0202,2025-10-09,CUST-0143,Delhi,Clothing,Formal Shirt,1,1646.32,1646.32,20.0,UPI,4.8
+ORD-2025-0203,2025-10-12,CUST-0092,Mumbai,Electronics,Wireless Earbuds,3,4617.95,13853.85,5.0,Net Banking,4.0
+ORD-2025-0204,2025-10-14,CUST-0128,Bangalore,Sports,Badminton Racket,2,2957.93,5915.86,15.0,,5.0
+ORD-2025-0205,2025-10-15,CUST-0003,Bangalore,Sports,Badminton Racket,2,1647.74,3295.48,15.0,UPI,4.9
+ORD-2025-0206,2025-10-17,CUST-0040,Delhi,Clothing,Running Hoodie,3,1420.43,4261.29,20.0,UPI,3.5
+ORD-2025-0207,2025-10-18,CUST-0125,Chennai,Beauty,Sunscreen SPF 50,3,697.84,2093.52,5.0,Net Banking,3.0
+ORD-2025-0208,2025-10-19,CUST-0003,Hyderabad,Grocery,Almonds Raw 1kg,6,1297.17,7783.02,20.0,UPI,3.5
+ORD-2025-0209,2025-10-19,CUST-0006,Delhi,Grocery,Green Tea Pack (100 bags),2,390.09,780.18,10.0,UPI,4.4
+ORD-2025-0210,2025-10-21,CUST-0001,Hyderabad,Electronics,Mechanical Keyboard,1,3010.45,3010.45,15.0,Credit Card,5.0
+ORD-2025-0211,2025-10-22,CUST-0052,Mumbai,Grocery,Organic Honey 500g,6,636.53,3819.18,20.0,Debit Card,4.5
+ORD-2025-0212,2025-10-22,CUST-0051,Pune,Beauty,Matte Lipstick,4,352.41,1409.64,20.0,UPI,4.5
+ORD-2025-0213,2025-10-22,CUST-0008,Delhi,Clothing,Cotton Kurta,2,889.13,1778.26,20.0,Debit Card,3.0
+ORD-2025-0214,2025-10-22,CUST-0040,Hyderabad,Electronics,Mechanical Keyboard,1,2818.51,2818.51,15.0,UPI,3.1
+ORD-2025-0215,2025-10-22,CUST-0149,Mumbai,Electronics,Mechanical Keyboard,1,2812.92,2812.92,20.0,UPI,2.5
+ORD-2025-0216,2025-10-23,CUST-0078,Hyderabad,Beauty,Face Wash Gel 150ml,1,422.8,422.8,,UPI,5.0
+ORD-2025-0217,2025-10-24,CUST-0034,Chennai,Furniture,Shoe Rack,2,1666.54,3333.08,20.0,Credit Card,3.0
+ORD-2025-0218,2025-10-26,CUST-0041,Hyderabad,Furniture,Bookshelf 4-Tier,1,5420.93,5420.93,20.0,Credit Card,5.0
+ORD-2025-0219,2025-10-26,CUST-0127,Mumbai,Grocery,Cold Pressed Olive Oil 1L,3,1427.35,4282.05,10.0,Credit Card,5.0
+ORD-2025-0220,2025-10-27,CUST-0001,Pune,Furniture,Bookshelf 4-Tier,2,3311.63,6623.26,5.0,Debit Card,3.6
+ORD-2025-0221,2025-10-29,CUST-0007,Delhi,Grocery,Arabica Coffee Beans 500g,6,546.09,3276.54,20.0,Debit Card,4.1
+ORD-2025-0222,2025-10-30,CUST-0023,Chennai,Furniture,Foldable Side Table,1,2749.67,2749.67,20.0,Cash on Delivery,3.7
+ORD-2025-0223,2025-10-30,CUST-0100,Mumbai,Furniture,Bean Bag XXL,1,3825.82,3825.82,20.0,UPI,4.0
+ORD-2025-0224,2025-10-30,CUST-0086,Delhi,Furniture,Bookshelf 4-Tier,1,6841.4,6841.4,20.0,Credit Card,4.5
+ORD-2025-0225,2025-10-31,CUST-0120,Bangalore,Beauty,Moisturizing Cream 100g,3,598.02,1794.06,20.0,Credit Card,3.4
+ORD-2025-0226,2025-10-31,CUST-0043,Delhi,Grocery,Organic Honey 500g,2,489.47,978.94,20.0,Credit Card,3.4
+ORD-2025-0227,2025-11-01,CUST-0001,Hyderabad, beauty,Mechanical Keyboard,1,5296.19,5296.19,15.0,Net Banking,3.5
+ORD-2025-0228,2025-11-01,CUST-0113,Delhi,Grocery,Almonds Raw 1kg,4,1028.2,4112.8,10.0,Debit Card,3.5
+ORD-2025-0229,2025-11-01,CUST-0003,Bangalore,Beauty,Sunscreen SPF 50,4,487.81,1951.24,10.0,Cash on Delivery,2.9
+ORD-2025-0230,2025-11-02,CUST-0001,Bangalore,Beauty,Hair Growth Oil 200ml,1,804.89,804.89,20.0,UPI,5.0
+ORD-2025-0231,2025-11-02,CUST-0116,Delhi,Furniture,Foldable Side Table,1,3453.17,3453.17,5.0,UPI,3.8
+ORD-2025-0232,2025-11-04,CUST-0048,Mumbai,Sports,Yoga Mat 6mm,1,1421.29,1421.29,15.0,Credit Card,4.0
+ORD-2025-0233,2025-11-04,CUST-0088,Mumbai,Grocery,Almonds Raw 1kg,2,1195.49,2390.98,5.0,Cash on Delivery,3.0
+ORD-2025-0234,2025-11-05,CUST-0034,Hyderabad,Beauty,Hair Growth Oil 200ml,1,698.56,698.56,15.0,UPI,3.9
+ORD-2025-0235,2025-11-05,CUST-0072,Delhi,Electronics,Wireless Earbuds,1,2815.6,2815.6,20.0,Cash on Delivery,4.0
+ORD-2025-0236,2025-11-05,CUST-0050,Bangalore,Clothing,Chino Trousers,1,1860.34,1860.34,15.0,Debit Card,4.7
+ORD-2025-0237,2025-11-06,CUST-0131,Delhi,Beauty,Hair Growth Oil 200ml,2,618.3,1236.6,10.0,Credit Card,5.0
+ORD-2025-0238,2025-11-07,CUST-0055,Chennai,Clothing,Formal Shirt,1,1540.53,1540.53,5.0,UPI,3.5
+ORD-2025-0239,2025-11-08,CUST-0070,Bangalore,Electronics,USB-C Hub,1,2651.1,2651.1,15.0,Credit Card,4.5
+ORD-2025-0240,2025-11-10,CUST-0074,Hyderabad,Grocery,Cold Pressed Olive Oil 1L,3,755.82,2267.46,5.0,Debit Card,4.0
+ORD-2025-0241,2025-11-10,CUST-0155,Bangalore,Furniture,Bean Bag XXL,1,2402.03,2402.03,20.0,Credit Card,4.0
+ORD-2025-0242,2025-11-11,CUST-0008,Chennai,Clothing,Graphic T-Shirt,4,905.59,3622.36,15.0,UPI,
+ORD-2025-0243,2025-11-11,CUST-0104,Mumbai,Electronics,Mechanical Keyboard,1,6715.41,6715.41,15.0,UPI,4.5
+ORD-2025-0244,2025-11-12,CUST-0016,Pune,Beauty,Matte Lipstick,1,378.26,378.26,10.0,UPI,3.0
+ORD-2025-0245,2025-11-13,CUST-0009,Hyderabad,Grocery,Green Tea Pack (100 bags),4,427.92,1711.68,20.0,Debit Card,4.3
+ORD-2025-0246,2025-11-15,CUST-0099,Mumbai,Clothing,Graphic T-Shirt,1,609.77,609.77,5.0,UPI,4.0
+ORD-2025-0247,2025-11-15,CUST-0151,Bangalore,Electronics,Mechanical Keyboard,1,4931.49,4931.49,20.0,UPI,3.0
+ORD-2025-0248,2025-11-17,CUST-0050,Hyderabad,Electronics,Smart Watch,1,12508.29,12508.29,10.0,Debit Card,4.5
+ORD-2025-0249,2025-11-18,CUST-0031,Bangalore,Grocery,Organic Honey 500g,3,583.87,1751.61,20.0,Credit Card,2.5
+ORD-2025-0250,2025-11-18,CUST-0159,Hyderabad,Grocery,Basmati Rice 5kg,5,837.97,4189.85,20.0,Credit Card,4.0
+ORD-2025-0251,2025-11-19,CUST-0021,Hyderabad,Clothing,Linen Dress,1,1970.72,1970.72,5.0,Cash on Delivery,3.6
+ORD-2025-0252,2025-11-23,CUST-0035,Pune,Electronics,USB-C Hub,1,2014.39,2014.39,20.0,Credit Card,3.5
+ORD-2025-0253,2025-11-23,CUST-0001,Mumbai,Sports,Gym Duffel Bag,1,1291.05,1291.05,20.0,UPI,3.9
+ORD-2025-0254,2025-11-24,CUST-0017,Hyderabad,Electronics,Bluetooth Speaker,1,2329.74,2329.74,15.0,UPI,4.0
+ORD-2025-0255,2025-11-25,CUST-0012,Hyderabad,Electronics,Power Bank 20000mAh,1,2753.28,2753.28,15.0,UPI,3.5
+ORD-2025-0256,2025-11-25,CUST-0002,,Beauty,Face Wash Gel 150ml,1,432.51,432.51,20.0,UPI,3.0
+ORD-2025-0257,2025-11-25,CUST-0012,Delhi,Grocery,Basmati Rice 5kg,2,513.96,1027.92,10.0,UPI,4.5
+ORD-2025-0258,2025-11-30,CUST-0069,Mumbai,Beauty,Moisturizing Cream 100g,2,614.75,1229.5,15.0,Credit Card,3.5
+ORD-2025-0259,2025-12-02,CUST-0003,Chennai,Beauty,Face Wash Gel 150ml,3,285.81,857.43,20.0,UPI,3.5
+ORD-2025-0260,2025-12-04,CUST-0013,Bangalore,Furniture,Foldable Side Table,1,2798.92,2798.92,20.0,UPI,3.5
+ORD-2025-0261,2025-12-04,CUST-0004,Bangalore,Sports,Yoga Mat 6mm,1,1345.51,1345.51,10.0,Credit Card,4.0
+ORD-2025-0262,2025-12-05,CUST-0137,Hyderabad,Electronics,Power Bank 20000mAh,1,1717.13,1717.13,5.0,UPI,4.0
+ORD-2025-0263,2025-12-06,CUST-0099,Pune,Sports,Yoga Mat 6mm,1,959.25,959.25,15.0,Credit Card,4.5
+ORD-2025-0264,2025-12-08,CUST-0001,Mumbai,Electronics,Smart Watch,1,89999.0,89999.0,0.0,Cash on Delivery,3.8
+ORD-2025-0265,2025-12-08,CUST-0003,Delhi,Grocery,Green Tea Pack (100 bags),4,552.66,2210.64,10.0,Credit Card,5.0
+ORD-2025-0266,2025-12-08,CUST-0016,Pune,Electronics,USB-C Hub,1,2033.84,2033.84,15.0,Debit Card,5.0
+ORD-2025-0267,2025-12-09,CUST-0026,Mumbai,Sports,Gym Duffel Bag,3,1469.47,4408.41,10.0,Credit Card,4.0
+ORD-2025-0268,2025-12-11,CUST-0125,Pune,Grocery,Arabica Coffee Beans 500g,6,591.41,3548.46,20.0,Credit Card,3.5
+ORD-2025-0269,2025-12-13,CUST-0049,Delhi,Clothing,Cotton Kurta,1,1643.71,1643.71,10.0,Debit Card,5.0
+ORD-2025-0270,2025-12-13,CUST-0016,Pune,Electronics,Power Bank 20000mAh,2,1857.31,3714.62,10.0,Credit Card,4.8
+ORD-2025-0271,2025-12-14,CUST-0131,Delhi,Beauty,Face Wash Gel 150ml,2,402.33,804.66,5.0,Credit Card,4.1
+ORD-2025-0272,2025-12-15,CUST-0048,Mumbai,Sports,Cricket Bat (Kashmir Willow),1,3124.22,3124.22,15.0,UPI,3.0
+ORD-2025-0273,2025-12-16,CUST-0037,Mumbai,Clothing,Formal Shirt,2,2441.75,4883.5,20.0,Debit Card,5.0
+ORD-2025-0274,2025-12-17,CUST-0029,Bangalore,Electronics,Wireless Earbuds,1,3405.82,3405.82,15.0,UPI,5.0
+ORD-2025-0275,2025-12-17,CUST-0081,Bangalore,Grocery,Cold Pressed Olive Oil 1L,5,1289.93,6449.65,10.0,UPI,3.0
+ORD-2025-0276,2025-12-17,CUST-0055,Pune,Sports,Running Shoes,4,2917.25,11669.0,15.0,Debit Card,4.0
+ORD-2025-0277,2025-12-18,CUST-0051,Hyderabad,Beauty,Face Wash Gel 150ml,3,503.97,1511.91,15.0,UPI,4.5
+ORD-2025-0278,2025-12-19,CUST-0020,Mumbai,Furniture,Bean Bag XXL,1,4231.63,4231.63,25.0,UPI,4.5
+ORD-2025-0279,2025-12-19,CUST-0002,Mumbai,Beauty,Matte Lipstick,2,578.58,1157.16,10.0,UPI,
+ORD-2025-0280,2025-12-20,CUST-0001,Mumbai,Electronics,Mechanical Keyboard,2,3157.16,6314.32,10.0,Credit Card,4.5
+ORD-2025-0281,2025-12-21,CUST-0007,Bangalore,Clothing,Slim Fit Jeans,3,3127.19,9381.57,5.0,Credit Card,4.0
+ORD-2025-0282,2025-12-21,CUST-0095,Delhi,Electronics,Mechanical Keyboard,2,6325.08,12650.16,5.0,UPI,4.5
+ORD-2025-0283,2025-12-22,CUST-0034,Bangalore,Electronics,Mechanical Keyboard,2,6946.32,13892.64,5.0,Credit Card,4.5
+ORD-2025-0284,2025-12-22,CUST-0003,Mumbai,Beauty,Sunscreen SPF 50,2,741.77,1483.54,15.0,UPI,3.0
+ORD-2025-0285,2025-12-24,CUST-0119,Chennai,Beauty,Matte Lipstick,2,670.35,1340.7,5.0,UPI,3.5
+ORD-2025-0286,2025-12-27,CUST-0057,Hyderabad,Electronics,Smart Watch,1,11216.91,11216.91,10.0,UPI,5.0
+ORD-2025-0287,2025-12-28,CUST-0017,Bangalore,Clothing,Linen Dress,1,2074.31,2074.31,20.0,Credit Card,4.0
+ORD-2025-0288,2025-12-28,CUST-0001,Pune,Clothing,Running Hoodie,4,2072.37,8289.48,10.0,UPI,4.0
+ORD-2025-0289,2025-12-29,CUST-0087,Hyderabad,Sports,Badminton Racket,2,1470.83,2941.66,5.0,Credit Card,5.0
+ORD-2025-0290,2025-12-30,CUST-0008,Hyderabad,Grocery,Basmati Rice 5kg,2,669.59,1339.18,5.0,UPI,5.0
+ORD-2025-0291,2025-12-30,CUST-0023,Delhi,Clothing,Chino Trousers,3,1842.93,5528.79,15.0,Cash on Delivery,3.5
+ORD-2025-0292,2025-12-31,CUST-0099,Bangalore,Grocery,Organic Honey 500g,1,674.56,674.56,5.0,Cash on Delivery,4.0
+ORD-2025-0293,2025-12-31,CUST-0053,Bangalore,Beauty,Hair Growth Oil 200ml,2,432.35,864.7,20.0,Credit Card,4.5
+ORD-2025-0294,2025-12-31,CUST-0122,Delhi,Beauty,Face Wash Gel 150ml,2,613.88,1227.76,20.0,Cash on Delivery,3.5
+ORD-2025-0016,2025-01-29,CUST-0016,Delhi,Grocery,Cold Pressed Olive Oil 1L,2,881.28,1762.56,20.0,UPI,4.5
+ORD-2025-0068,2025-04-29,CUST-0001,Bangalore,Clothing,Formal Shirt,1,2064.46,2064.46,0.0,UPI,5.0
+ORD-2025-0121,2025-07-13,CUST-0019,Mumbai,Clothing,Cotton Kurta,1,1082.57,1082.57,0.0,UPI,3.4
+ORD-2025-0171,2025-09-05,CUST-0089,Mumbai,Sports,Badminton Racket,4,2960.56,11842.24,15.0,UPI,4.0
+ORD-2025-0221,2025-10-29,CUST-0007,Delhi,Grocery,Arabica Coffee Beans 500g,6,546.09,3276.54,20.0,Debit Card,4.1
+ORD-2025-0281,2025-12-21,CUST-0007,Bangalore,Clothing,Slim Fit Jeans,3,3127.19,9381.57,5.0,Credit Card,4.0
