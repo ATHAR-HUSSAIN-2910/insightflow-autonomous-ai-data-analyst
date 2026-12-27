@@ -1,6 +1,7 @@
 import os
 import json
 import html
+import time
 from io import BytesIO
 
 import pandas as pd
@@ -27,6 +28,9 @@ BACKEND_URL = os.getenv(
 ).rstrip("/")
 
 MAX_FILE_SIZE_MB = 10
+BACKEND_STARTUP_TIMEOUT_SECONDS = 300
+BACKEND_RETRY_INTERVAL_SECONDS = 4
+BACKEND_HEALTH_TIMEOUT = (3, 5)
 
 for key, default in {
     "uploaded_dataset": None,
@@ -39,6 +43,9 @@ for key, default in {
     "pdf_report_error": None,
     "_scroll_target": None,
     "_show_analysis_success": False,
+    "backend_ready": False,
+    "backend_startup_started_at": None,
+    "backend_startup_error": None,
 }.items():
     if key not in st.session_state:
         st.session_state[key] = default
@@ -90,6 +97,107 @@ def hide_uploader_size_hint():
         """,
         height=0,
     )
+
+
+def check_backend_health():
+    """Return True only when the backend /health endpoint responds successfully."""
+    try:
+        health = requests.get(
+            f"{BACKEND_URL}/health",
+            timeout=BACKEND_HEALTH_TIMEOUT,
+        )
+        return health.status_code == 200
+    except requests.RequestException:
+        return False
+
+
+def wait_for_backend_startup():
+    """
+    Wake the sleeping Render backend and wait until it is healthy.
+
+    The waiting UI is shown only once per backend startup attempt. Once the
+    backend responds, all temporary startup UI is cleared and the app reruns
+    cleanly with only the normal connected status shown.
+    """
+    if st.session_state.get("backend_ready"):
+        return True
+
+    if st.session_state.get("backend_startup_started_at") is None:
+        st.session_state.backend_startup_started_at = time.time()
+
+    start_time = st.session_state.backend_startup_started_at
+
+    message_placeholder = st.empty()
+    progress_placeholder = st.empty()
+    status_placeholder = st.empty()
+
+    message_placeholder.info(
+        "Welcome to InsightFlow! We're starting the AI analysis engine. "
+        "Since this application uses free hosting, the backend may take a few "
+        "moments to wake up. Please stay on this page. We'll connect automatically."
+    )
+
+    while True:
+        if check_backend_health():
+            message_placeholder.empty()
+            progress_placeholder.empty()
+            status_placeholder.empty()
+
+            st.session_state.backend_ready = True
+            st.session_state.backend_startup_error = None
+            st.session_state.backend_startup_started_at = None
+            st.rerun()
+
+        elapsed = time.time() - start_time
+
+        if elapsed >= BACKEND_STARTUP_TIMEOUT_SECONDS:
+            st.session_state.backend_startup_error = (
+                "We could not connect to the AI analysis engine within a few minutes. "
+                "Please try again. The service may still be waking up."
+            )
+            message_placeholder.empty()
+            progress_placeholder.empty()
+            status_placeholder.empty()
+            return False
+
+        progress_value = min(
+            95,
+            max(1, int((elapsed / BACKEND_STARTUP_TIMEOUT_SECONDS) * 100)),
+        )
+        progress_placeholder.progress(progress_value)
+        status_placeholder.info(
+            f"Still starting the AI analysis engine... "
+            f"({int(elapsed)}s elapsed). Retrying automatically every few seconds."
+        )
+
+        time.sleep(BACKEND_RETRY_INTERVAL_SECONDS)
+
+
+def show_backend_startup_error():
+    """Show a friendly timeout message and a retry button."""
+    st.markdown(
+        '<div class="status-pill offline">'
+        'Backend did not start in time — please retry'
+        '</div>',
+        unsafe_allow_html=True,
+    )
+
+    st.error(
+        st.session_state.backend_startup_error
+        or "The AI analysis engine could not be reached. Please try again."
+    )
+
+    if st.button(
+        "Retry connecting to backend",
+        use_container_width=True,
+        key="retry_backend_startup",
+    ):
+        st.session_state.backend_ready = False
+        st.session_state.backend_startup_started_at = None
+        st.session_state.backend_startup_error = None
+        st.rerun()
+
+    st.stop()
 
 
 # --------------------------------------------------
@@ -1971,18 +2079,15 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-try:
+if not st.session_state.backend_ready:
+    if st.session_state.backend_startup_error:
+        show_backend_startup_error()
+    else:
+        backend_ready_now = wait_for_backend_startup()
+        if not backend_ready_now:
+            show_backend_startup_error()
 
-    health = requests.get(
-        f"{BACKEND_URL}/health",
-        timeout=3
-    )
-
-    backend_online = health.status_code == 200
-
-except requests.RequestException:
-    backend_online = False
-
+backend_online = bool(st.session_state.backend_ready)
 
 if backend_online:
     st.markdown(
@@ -1992,10 +2097,11 @@ if backend_online:
 else:
     st.markdown(
         '<div class="status-pill offline">'
-        'Backend unavailable — start FastAPI before uploading or analyzing a dataset'
+        'Backend is still starting — please retry'
         '</div>',
         unsafe_allow_html=True,
     )
+    st.stop()
 
 
 # --------------------------------------------------
