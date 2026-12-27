@@ -115,11 +115,18 @@ def wait_for_backend_startup():
     """
     Wake the sleeping Render backend and wait until it is healthy.
 
-    The waiting UI is shown only once per backend startup attempt. Once the
+    Uses an indeterminate spinner rather than a percentage progress bar so the
+    user does not interpret a partially filled bar as slow/stalled. Once the
     backend responds, all temporary startup UI is cleared and the app reruns
     cleanly with only the normal connected status shown.
     """
     if st.session_state.get("backend_ready"):
+        return True
+
+    if check_backend_health():
+        st.session_state.backend_ready = True
+        st.session_state.backend_startup_error = None
+        st.session_state.backend_startup_started_at = None
         return True
 
     if st.session_state.get("backend_startup_started_at") is None:
@@ -128,7 +135,6 @@ def wait_for_backend_startup():
     start_time = st.session_state.backend_startup_started_at
 
     message_placeholder = st.empty()
-    progress_placeholder = st.empty()
     status_placeholder = st.empty()
 
     message_placeholder.info(
@@ -137,10 +143,18 @@ def wait_for_backend_startup():
         "moments to wake up. Please stay on this page. We'll connect automatically."
     )
 
+    waiting_messages = [
+        "Waking up the AI analysis engine...",
+        "Connecting to InsightFlow services...",
+        "Waiting for the backend to respond...",
+        "Almost there — finishing backend startup...",
+    ]
+
+    attempt = 0
+
     while True:
         if check_backend_health():
             message_placeholder.empty()
-            progress_placeholder.empty()
             status_placeholder.empty()
 
             st.session_state.backend_ready = True
@@ -156,21 +170,18 @@ def wait_for_backend_startup():
                 "Please try again. The service may still be waking up."
             )
             message_placeholder.empty()
-            progress_placeholder.empty()
             status_placeholder.empty()
             return False
 
-        progress_value = min(
-            95,
-            max(1, int((elapsed / BACKEND_STARTUP_TIMEOUT_SECONDS) * 100)),
-        )
-        progress_placeholder.progress(progress_value)
-        status_placeholder.info(
-            f"Still starting the AI analysis engine... "
-            f"({int(elapsed)}s elapsed). Retrying automatically every few seconds."
-        )
+        spin_text = waiting_messages[attempt % len(waiting_messages)]
 
-        time.sleep(BACKEND_RETRY_INTERVAL_SECONDS)
+        with status_placeholder.container():
+            with st.spinner(
+                f"{spin_text} ({int(elapsed)}s elapsed — retrying automatically)"
+            ):
+                time.sleep(BACKEND_RETRY_INTERVAL_SECONDS)
+
+        attempt += 1
 
 
 def show_backend_startup_error():
