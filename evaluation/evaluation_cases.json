@@ -1,0 +1,78 @@
+
+[
+  {
+    "id": "routing_data_quality",
+    "query": "Check the dataset structure, data types, missing values, duplicate records, and inconsistent categories. Focus only on data quality.",
+    "expected_agents": ["data_understanding", "insights_reporting"]
+  },
+  {
+    "id": "routing_eda",
+    "query": "Explore monthly sales trends, category performance, distributions, and generate useful visualizations.",
+    "expected_agents": ["data_understanding", "eda", "insights_reporting"]
+  },
+  {
+    "id": "routing_statistics",
+    "query": "Test whether sales differ significantly across payment methods and examine the statistical relationship between quantity and sales.",
+    "expected_agents": ["data_understanding", "statistical_analysis", "insights_reporting"]
+  },
+  {
+    "id": "routing_comprehensive",
+    "query": "Analyze this dataset comprehensively and identify data quality issues, exploratory patterns, statistical findings, and actionable business insights.",
+    "expected_agents": ["data_understanding", "eda", "statistical_analysis", "insights_reporting"]
+  },
+  {
+    "id": "routing_dataset_profile",
+    "query": "Give me a complete overview of the dataset, including its shape, column names, data types, and numerical and categorical columns.",
+    "expected_agents": ["data_understanding", "insights_reporting"]
+  },
+  {
+    "id": "routing_missing_values",
+    "query": "Find all missing values, identify affected columns and summarize the missing data.",
+    "expected_agents": ["data_understanding", "insights_reporting"]
+  },
+  {
+    "id": "routing_duplicates",
+    "query": "Check for duplicate records and explain how many duplicate rows exist in the dataset.",
+    "expected_agents": ["data_understanding", "insights_reporting"]
+  },
+ {
+  "id": "routing_outliers",
+  "query": "Identify potential outliers in the dataset and summarize data quality concerns.",
+  "expected_agents": ["data_understanding", "eda", "insights_reporting"]
+ },
+  {
+    "id": "routing_sales_distribution",
+    "query": "Study the distribution of sales and quantity using histograms and other suitable visualizations.",
+    "expected_agents": ["data_understanding", "eda", "insights_reporting"]
+  },
+  {
+    "id": "routing_category_comparison",
+    "query": "Compare sales performance across product categories and visualize the differences.",
+    "expected_agents": ["data_understanding", "eda", "insights_reporting"]
+  },
+  {
+    "id": "routing_correlation_visualization",
+    "query": "Create a correlation heatmap to visualize relationships between numerical columns.",
+    "expected_agents": ["data_understanding", "eda", "insights_reporting"]
+  },
+  {
+    "id": "routing_scatter_analysis",
+    "query": "Use scatter plots to explore the relationship between quantity and sales and identify visible patterns.",
+    "expected_agents": ["data_understanding", "eda", "insights_reporting"]
+  },
+  {
+    "id": "routing_pearson_test",
+    "query": "Calculate the Pearson correlation coefficient and p-value between quantity and sales to test their statistical relationship.",
+    "expected_agents": ["data_understanding", "statistical_analysis", "insights_reporting"]
+  },
+  {
+    "id": "routing_hypothesis_testing",
+    "query": "Perform hypothesis testing to determine whether differences in sales across payment methods are statistically significant.",
+    "expected_agents": ["data_understanding", "statistical_analysis", "insights_reporting"]
+  },
+{
+  "id": "routing_statistical_significance",
+  "query": "Examine statistical relationships between numerical variables and interpret the significance of the findings.",
+  "expected_agents": ["data_understanding", "eda", "statistical_analysis", "insights_reporting"]
+}
+]

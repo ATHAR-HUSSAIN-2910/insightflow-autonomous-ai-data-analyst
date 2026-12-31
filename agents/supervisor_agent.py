@@ -167,7 +167,11 @@ ROUTING RULES:
   comparisons.
 - Include both eda and statistical_analysis when necessary.
 - Do not select unnecessary agents.
-
+- Do not include eda for basic dataset profiling,
+  including dataset shape, column names, data types,
+  and identification of numerical and categorical columns,
+  unless the user explicitly requests exploratory analysis.
+  
 DATASET INFORMATION:
 
 Rows: {len(df)}
